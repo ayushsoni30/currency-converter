@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Currency Converter</h2>
+
+      <input type="number" id="amount" placeholder="Enter Amount" />
+
+      <div class="dropdown">
+        <select id="fromCurrency"></select>
+       <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+        <select id="toCurrency"></select>
+      </div>
+
+      <button onclick="convertCurrency()">Convert</button>
+
+      <h3 id="result"></h3>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
